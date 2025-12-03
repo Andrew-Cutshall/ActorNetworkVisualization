@@ -20,9 +20,6 @@
 
 //Header Files
 #include "window.h"
-#include "graph.h"
-#include "bfh.h"
-#include "dijkstra.h"
 #include "dataCollection.h"
 #include "config.h"
 
@@ -30,23 +27,20 @@
 // src/			        : All source code files
 //     main.cpp         : Main entry point of the program
 //     window.h/cpp     : Window creation and management
-//     graph.h/cpp      : Graph data structure implementation, graph is weighted, and can be called unweighted. Nodes are weighted for visual usage
-//     bfs.h/cpp	    : Breadth-First Search algorithm implementation
-//     dijkstra.h/cpp   : Dijkstra's algorithm implementation
 //     config.h/cpp     : Handles config settings
 //     dataCollection.h : Data collection and file creation from TMDB API, also collects images for use in window. Used to manage vector of actors as well.
 // ----------------------------------------------------------------------------------------------------------------
 // 
 // assets/              : All assets used in the program (mostly images for U/I)
 //        images/       : All images used in the program
-//        data.     : Data file created from dataCollection.h for use in the program (As of 5:50PM on 11/25/2025, have not decided on file format)
+//        data.         : Data file created from dataCollection.h for use in the program (As of 5:50PM on 11/25/2025, have not decided on file format)
 
 
 
 //Main function
 int main() {
 	/*
-	if (combineDatabaseYears(1900, 2012)) {
+	if (combineDatabaseYears(1900, 2025)) {
 		std::cout << "Database combined successfully.\n";
 	}
 	else {
@@ -57,16 +51,8 @@ int main() {
 
 	//SQLite::Database db = openMainDatabase();
 	//loadActorDataFromDB(db);
-
-	
-	//Data Collection Code - Uncomment to run data collection separately
-	const std::string yearPath = "assets/yearStatus.csv";
-	runWorker(yearPath);
-	/*
-	============================================================
-	//referenced https://www.sfml-dev.org/
-	//Color Palette: https://colorswall.com/palette/27237
-	*/
+	//const std::string yearPath = "assets/yearStatus.csv";
+	//runWorker(yearPath);
 
 	sf::RenderWindow window(sf::VideoMode::getDesktopMode(), "A Study of Actor Networks: Shortest Hops vs. Strongest Connections", sf::State::Windowed);
 	Window mainWindow(window);

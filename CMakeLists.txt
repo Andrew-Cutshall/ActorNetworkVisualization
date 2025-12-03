@@ -5,9 +5,6 @@ include_directories(include)
 # Define Source Files
 set(SOURCE_FILES
     "src/window.cpp"
-    "src/bfh.cpp"
-    "src/dijkstra.cpp"
-    "src/graph.cpp"
     "src/dataCollection.cpp"
 )
 

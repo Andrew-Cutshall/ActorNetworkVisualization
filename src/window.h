@@ -12,9 +12,6 @@
 #include <cstdlib>
 #include <thread>
 #include "window.h"
-#include "graph.h"   
-#include "bfh.h"
-#include "dijkstra.h" 
 #include "dataCollection.h"
 
 class Window {
